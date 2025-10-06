@@ -1,0 +1,323 @@
+/* ------------------------------
+  General Styling
+------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+/* ------------------------------
+  Navigation Bar
+------------------------------- */
+nav {
+  background: #ff4081;
+  padding: 1rem 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  border-bottom: 2px solid #fff;
+  color: #ffe5f0;
+}
+
+/* ------------------------------
+  Header / Cover Section
+------------------------------- */
+.cover {
+  position: relative;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 10%, transparent 20%);
+  background-size: 10% 10%;
+  animation: backgroundMove 10s linear infinite;
+}
+
+@keyframes backgroundMove {
+  from { transform: translate(0, 0); }
+  to { transform: translate(5%, 5%); }
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  margin-bottom: 15px;
+  transition: transform 0.4s;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* ------------------------------
+  Skills Section
+------------------------------- */
+#skills-list {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.skill-bar {
+  width: 100%;
+  background: #e0e0e0;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  background: linear-gradient(90deg, #ff4081, #ff79a8);
+  height: 12px;
+  width: 0;
+  border-radius: 20px;
+  transition: width 1s ease-in-out;
+}
+
+/* ------------------------------
+  Projects Section
+------------------------------- */
+#projects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+  color: #ff4081;
+}
+
+.read-more {
+  color: #4caf50;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #4caf50;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.project-btn:hover {
+  background: #45a049;
+}
+
+/* ------------------------------
+  Contact Form
+------------------------------- */
+form {
+  max-width: 500px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #ff79a8;
+}
+
+/* ------------------------------
+  Back to Top Button
+------------------------------- */
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: none;
+  transition: background 0.3s;
+  z-index: 1000;
+}
+
+#backToTop:hover {
+  background: #ff79a8;
+}
+
+/* ------------------------------
+  Footer
+------------------------------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #ff4081;
+  color: white;
+  margin-top: 40px;
+  position: relative;
+}
+
+#live-time {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  color: #fff5f8;
+}
+
+/* ------------------------------
+  Theme Toggle Button
+------------------------------- */
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.theme-toggle:hover {
+  background: #45a049;
+}
+
+/* ------------------------------
+  Responsive Design
+------------------------------- */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .cover {
+    height: 80vh;
+  }
+
+  #projects-list {
+    grid-template-columns: 1fr;
+  }
+}

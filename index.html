@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonam Choki | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cover Section -->
+  <header class="cover">
+    <div class="overlay"></div>
+    <div class="header-content">
+      <img src="profile.jpg" alt="Profile Photo" class="profile-pic">
+      <h1>Sonam Choki</h1>
+      <p class="tagline">Future-ready Educator & IT Enthusiast</p>
+      <p><strong>Student ID:</strong> 08230194 | <strong>Programme:</strong> BEd IT</p>
+    </div>
+  </header>
+
+  <!-- Skills Section (for JS) -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div id="skills-list"></div> <!-- JS will populate this -->
+  </section>
+
+  <!-- Projects Section (for JS) -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div id="projects-list"></div> <!-- JS will populate this -->
+  </section>
+
+  <!-- Contact Section (for JS) -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sonam Choki | Student ID: 08230194</p>
+  </footer>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
